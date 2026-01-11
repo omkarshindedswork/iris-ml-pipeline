@@ -1,0 +1,13 @@
+# Jupyter
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Python
+__pycache__/
+*.pyc
+
+# Model files
+*.pkl
+
+# OS files
+.DS_Store
